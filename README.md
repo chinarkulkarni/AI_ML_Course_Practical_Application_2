@@ -1,4 +1,4 @@
-# AI\_ML\_Course\_Practical\_Application\_1
+# AI_ML_Course_Practical_Application_2
 
 
 
