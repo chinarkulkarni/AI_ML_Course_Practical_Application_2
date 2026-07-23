@@ -28,11 +28,11 @@ This is a repository for the Practical Application 2 in Module 11 of Berkeley Ha
 
 ### 5\. Data Modeling Techniques Used:
 
-#### * Multiple Linear Regression
-#### * Polynomial Feature Engineering
-#### * Sequential Feature Selection
-#### * Scaled Ridge Regression with GridSearch Hyperparameters
-#### * Scaled Lasso Regression
+* Multiple Linear Regression
+* Polynomial Feature Engineering
+* Sequential Feature Selection
+* Scaled Ridge Regression with GridSearch Hyperparameters
+* Scaled Lasso Regression
 
 ### 6\. Here are the findings made during the data analysis:
 
@@ -40,12 +40,12 @@ This is a repository for the Practical Application 2 in Module 11 of Berkeley Ha
 * Lasso Regression also provided equally good results, however the objective did not converge with the default number of iterations of 1000. Hence, it was deemed to be highly complex with a large number of iterations required for convergence.
 * Here are the biggest determining factors for the used car price:
 
-  #### * Year
-  #### * Cylinders
-  #### * Odometer
-  #### * Fuel
-  #### * Transmission
-  #### * Size
-  #### * Drive
-  #### * Type
+  * Year
+  * Cylinders
+  * Odometer
+  * Fuel
+  * Transmission
+  * Size
+  * Drive
+  * Type
 
