@@ -12,7 +12,7 @@ This is a repository for the Practical Application 2 in Module 11 of Berkeley Ha
 
 ### 2\. Notebook link
 
-* The link for the notebook file: https://github.com/chinarkulkarni/AI\_ML\_Course\_Practical\_Application\_2/blob/main/prompt\_II.ipynb
+* The link for the notebook file: https://github.com/chinarkulkarni/AI\_ML\_Course\_Practical\_Application\_2/blob/main/prompt_II.ipynb
 
 ### 3\. Data Overview:
 
