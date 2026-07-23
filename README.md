@@ -6,9 +6,9 @@ This is a repository for the Practical Application 2 in Module 11 of Berkeley Ha
 
 
 
-1. ### Project Title: What drives the Price of a Car?
+### 1\. Project Title: What drives the Price of a Car?
 
-   * This application reads the data from vehicles.csv, performs data preparation, data cleanup, builds a variety of supervised learning models, and provides the recommendations of the best model as well as the biggest driving factors of the used car prices.
+* This application reads the data from vehicles.csv, performs data preparation, data cleanup, builds a variety of supervised learning models, and provides the recommendations of the best model as well as the biggest driving factors of the used car prices.
 
 ### 2\. Notebook link
 
@@ -28,24 +28,24 @@ This is a repository for the Practical Application 2 in Module 11 of Berkeley Ha
 
 ### 5\. Data Modeling Techniques Used:
 
-* Multiple Linear Regression
-* Polynomial Feature Engineering
-* Sequential Feature Selection
-* Scaled Ridge Regression with GridSearch Hyperparameters
-* Scaled Lasso Regression
+#### * Multiple Linear Regression
+#### * Polynomial Feature Engineering
+#### * Sequential Feature Selection
+#### * Scaled Ridge Regression with GridSearch Hyperparameters
+#### * Scaled Lasso Regression
 
-### 5\. Here are the findings made during the data analysis:
+### 6\. Here are the findings made during the data analysis:
 
 * The Ridge Regression with Alpha = 0.1 was determined to be the best model for price prediction.
 * Lasso Regression also provided equally good results, however the objective did not converge with the default number of iterations of 1000. Hence, it was deemed to be highly complex with a large number of iterations required for convergence.
 * Here are the biggest determining factors for the used car price:
 
-  * Year
-  * Cylinders
-  * Odometer
-  * Fuel
-  * Transmission
-  * Size
-  * Drive
-  * Type
+  #### * Year
+  #### * Cylinders
+  #### * Odometer
+  #### * Fuel
+  #### * Transmission
+  #### * Size
+  #### * Drive
+  #### * Type
 
